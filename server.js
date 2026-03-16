@@ -10,7 +10,8 @@ app.use(cors());
 
 // Routes
 app.use('/api/users', require('./users/users.controller'));
-app.use('/api/classrooms', require('./classrooms/classroom.controller'));
+app.use('/api/classrooms', require('./classroom/classroom.controller'));
+
 
 // Global error handler
 app.use(errorHandler);
