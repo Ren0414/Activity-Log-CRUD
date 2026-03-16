@@ -4,6 +4,7 @@ const Joi = require('joi');
 const validateRequest = require('_middleware/validate-request');
 const Role = require('_helpers/role');
 const userService = require('./user.service');
+const logActivity = require('../_helpers/activitylog.helper');
 
 
 router.get('/', getAll);
